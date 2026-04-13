@@ -1,0 +1,12 @@
+.col-news {
+  background-color: #b5cd6a;
+  padding: 12px;
+  width: 120px;
+}
+
+.col-news h2 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #4a5e10;
+}

@@ -1,0 +1,28 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  background-color: #fff;
+}
+
+.logotipo {
+  font-size: 20px;
+  color: #e07820;
+  font-weight: bold;
+}
+
+.buscar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #555;
+}
+
+.buscar input {
+  border: 1px solid #aaa;
+  padding: 3px 6px;
+  font-size: 13px;
+  width: 120px;
+} 

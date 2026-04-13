@@ -1,0 +1,15 @@
+.visor {
+  flex: 1;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ccc;
+  background-color: #f0f0f8;
+}
+
+.visor img {
+  max-width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+}

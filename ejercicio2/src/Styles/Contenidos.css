@@ -1,0 +1,24 @@
+.contenidos {
+  flex: 1;
+  padding: 30px;
+  background-color: #ffffff;
+  border-right: 1px solid #ccc;
+
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;      
+  justify-content: center;  
+  text-align: center;
+}
+
+.contenidos h2 {
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.contenidos p {
+  color: #555;
+  line-height: 1.6;
+}

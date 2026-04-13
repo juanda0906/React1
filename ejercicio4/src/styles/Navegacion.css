@@ -1,0 +1,23 @@
+.navegacion {
+  margin-bottom: 10px;
+}
+
+.navegacion a {
+  color: #0000cc;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.navegacion a:hover {
+  text-decoration: underline;
+}
+
+.navegacion a.activo {
+  color: #cc0000;
+  text-decoration: underline;
+}
+
+.separador {
+  color: #000;
+  font-size: 14px;
+}

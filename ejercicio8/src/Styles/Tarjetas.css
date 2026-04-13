@@ -1,0 +1,35 @@
+.tarjetas {
+  display: flex;
+  gap: 16px;
+  justify-content: flex-end;
+  padding: 16px 24px 0 24px;
+}
+
+.tarjeta {
+  width: 120px;
+  height: 80px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.tarjeta.morada {
+  background-color: #ab47bc;
+}
+
+.tarjeta.verde {
+  background-color: #26a69a;
+}
+
+.tarjeta .numero {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.tarjeta .etiqueta {
+  font-size: 11px;
+  text-align: center;
+}

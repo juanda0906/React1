@@ -1,0 +1,28 @@
+.navbar {
+  background-color: #3f51b5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+}
+
+.navbar .marca {
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.navbar .links {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar .links a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.navbar .links a:hover {
+  text-decoration: underline;
+}

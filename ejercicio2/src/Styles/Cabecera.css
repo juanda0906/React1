@@ -1,0 +1,11 @@
+.cabecera {
+  background-color: #4a90d9;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.cabecera h1 {
+  font-size: 24px;
+  font-weight: bold;
+}

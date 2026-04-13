@@ -1,0 +1,12 @@
+.col-contact {
+  background-color: #e8780a;
+  padding: 12px;
+  width: 140px;
+}
+
+.col-contact h2 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #7a3a00;
+}

@@ -1,0 +1,27 @@
+.subnav {
+  background-color: #2196f3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px;
+}
+
+.subnav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.subnav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.subnav-links a:hover {
+  text-decoration: underline;
+}
+
+.subnav-titulo {
+  color: white;
+  font-size: 13px;
+}

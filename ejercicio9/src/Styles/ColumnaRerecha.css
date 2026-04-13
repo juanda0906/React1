@@ -1,0 +1,41 @@
+.col-derecha {
+  width: 160px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.seccion-derecha {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.titulo-derecha {
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+  padding: 4px 8px;
+  margin-bottom: 8px;
+}
+
+.titulo-derecha.naranja {
+  background-color: #e07820;
+}
+
+.seccion-derecha p {
+  font-size: 11px;
+  color: #444;
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.seguir {
+  font-size: 11px;
+  color: #e07820;
+  text-decoration: none;
+}
+
+.seguir:hover {
+  text-decoration: underline;
+}

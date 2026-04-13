@@ -1,0 +1,17 @@
+.miniaturas {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  width: 120px;
+}
+
+.miniaturas img {
+  width: 100%;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.miniaturas img:hover {
+  border: 2px solid #4a4aaa;
+}

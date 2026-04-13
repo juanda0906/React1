@@ -1,0 +1,18 @@
+.grafica-contenedor {
+  margin: 16px 24px;
+  padding: 16px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+.grafica-contenedor h3 {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 16px;
+}
+
+.grafica {
+  max-width: 300px;
+  margin: 0 auto;
+}
